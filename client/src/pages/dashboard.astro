@@ -1,0 +1,13 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const userName =
+  typeof Astro.locals.user?.name === "string" ? Astro.locals.user.name : null;
+---
+
+<Layout>
+  <h1>Dashboard</h1>
+  <p>
+    Session verified{userName ? ` for ${userName}` : ""}.
+  </p>
+</Layout>
