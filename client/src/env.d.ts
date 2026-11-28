@@ -1,0 +1,8 @@
+/// <reference types="astro/client" />
+
+declare namespace App {
+  interface Locals {
+    user?: Record<string, unknown>;
+    session?: Record<string, unknown>;
+  }
+}
